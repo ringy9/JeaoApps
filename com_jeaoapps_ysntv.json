@@ -51,7 +51,15 @@
       6,
       13,
       667,
-      10
+      10,
+      5,
+      9,
+      7,
+      36,
+      29,
+      32,
+      34,
+      30
     ],
     "featured_fixture_ids": [],
     "strong_team_ids": [
@@ -240,7 +248,7 @@
     "icon": "",
     "update_button_text": "تحديث الآن",
     "later_button_text": "لاحقاً",
-    "update_url": "https://play.google.com/store/apps/details?id=com.ILYacineTV.proWorld",
+    "update_url": "https://play.google.com/store/apps/details?id=com.jeaoapps.ysntv",
     "show_every_launch": false
   },
   "exit_dialog": {
@@ -470,7 +478,7 @@
     "message": "لدعم التطبيق، شاركه مع 5 من أصدقائك أو قيّمه ب5 نجوم",
     "rate_button": "تقييم التطبيق",
     "share_button": "مشاركة التطبيق",
-    "store_url": "https://play.google.com/store/apps/details?id=com.ILYacineTV.proWorld",
+    "store_url": "https://play.google.com/store/apps/details?id=com.jeaoapps.ysntv",
     "shine_enabled": true,
     "background_image_url": "https://github.com/ringy9/pic/blob/main/rateusapp.png?raw=true",
     "pulse_enabled": true,
@@ -478,7 +486,7 @@
     "pulse_duration_ms": 3400
   },
   "live_notifications": {
-    "enabled": true,
+    "enabled": false,
     "teams": [
       "Real Madrid",
       "Barcelona",
@@ -515,5 +523,13 @@
     "message": "{home} × {away} • {league} — اضغط لمتابعة تفاصيل المباراة",
     "button": "تفاصيل المباراة",
     "segment": "Subscribed Users"
+  },
+  "kickoff_alerts": {
+    "enabled": true,
+    "max_per_day": 3,
+    "title": "🔴 انطلقت الآن",
+    "message": "{home} × {away} • {league}",
+    "priority": {},
+    "national_teams": []
   }
 }
