@@ -264,16 +264,16 @@
   },
   "ads_config": {
     "enabled": true,
-    "default_network": "levelplay",
-    "fallback_network": "admob",
+    "default_network": "admob",
+    "fallback_network": "levelplay",
     "admob": {
       "enabled": true,
-      "app_id": "ca-app-pub-8787914644651926~3583501144",
-      "banner_id": "ca-app-pub-8787914644651926/8003533549",
-      "interstitial_id": "ca-app-pub-8787914644651926/3969075291",
-      "native_id": "ca-app-pub-8787914644651926/5609460027",
-      "app_open_id": "ca-app-pub-8787914644651926/6227151514",
-      "rewarded_id": "ca-app-pub-8787914644651926/1067579787"
+      "app_id": "ca-app-pub-9297113109682195~2812265080",
+      "banner_id": "ca-app-pub-9297113109682195/7708268468",
+      "interstitial_id": "ca-app-pub-9297113109682195/4012566036",
+      "native_id": "ca-app-pub-9297113109682195/4339869091",
+      "app_open_id": "ca-app-pub-9297113109682195/5246856735",
+      "rewarded_id": ""
     },
     "max": {
       "enabled": false,
@@ -366,8 +366,8 @@
     "placements": {
       "banner": {
         "enabled": true,
-        "network": "levelplay",
-        "fallback_network": "admob",
+        "network": "admob",
+        "fallback_network": "levelplay",
         "show_on": [
           "matches",
           "leagues",
@@ -384,19 +384,19 @@
       },
       "rewarded": {
         "enabled": true,
-        "network": "levelplay",
+        "network": "admob",
         "show_on_first_match_click": false,
         "wait_for_load_ms": 2500,
         "fallback_to_interstitial": false
       },
       "interstitial": {
         "enabled": true,
-        "network": "levelplay",
-        "fallback_network": "admob",
+        "network": "admob",
+        "fallback_network": "levelplay",
         "first_click": true,
         "first_click_only": false,
-        "show_every_clicks": 5,
-        "min_seconds_between_ads": 30,
+        "show_every_clicks": 3,
+        "min_seconds_between_ads": 0,
         "show_on_clicks": [
           "match_click",
           "highlight_click",
